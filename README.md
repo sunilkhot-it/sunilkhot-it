@@ -4,7 +4,7 @@ I work in IT support, with experience troubleshooting Windows and Microsoft 365.
 
 ## Portfolio
 
-- [Windows IT Support Toolkit](https://github.com/sunilkhot171949-arch/windows-it-support-toolkit) — read-only PowerShell checks for everyday troubleshooting.
-- [Cloud Security Labs](https://github.com/sunilkhot171949-arch/cloud-security-labs) — an Azure RBAC walkthrough for testing least-privilege access.
+- [Windows IT Support Toolkit](https://github.com/sunilkhot-it/windows-it-support-toolkit) — read-only PowerShell checks for everyday troubleshooting.
+- [Cloud Security Labs](https://github.com/sunilkhot-it/cloud-security-labs) — an Azure RBAC walkthrough for testing least-privilege access.
 
 [LinkedIn](https://www.linkedin.com/in/sunil-khot/)
